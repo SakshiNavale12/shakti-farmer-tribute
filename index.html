@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shakti - A Tribute to Our Farmer Mother</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="leaf">🌿</span> Shakti
+    </div>
+    <ul class="nav-links">
+      <li><a href="#story">Her Story</a></li>
+      <li><a href="#routine">Daily Routine</a></li>
+      <li><a href="#health">Health Care</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#tribute">Tribute</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">30 Years of Strength</div>
+      <h1>She is <span class="highlight">Shakti</span></h1>
+      <p class="hero-subtitle">A farmer. A mother. A warrior.<br>She wakes before the sun and rests after everyone else.</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">30+</span>
+          <span class="stat-label">Years of Service</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">10</span>
+          <span class="stat-label">People She Feeds</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">365</span>
+          <span class="stat-label">Days a Year</span>
+        </div>
+      </div>
+      <a href="#story" class="btn-primary">Read Her Story</a>
+    </div>
+    <div class="hero-image">
+      <div class="farmer-illustration">
+        <div class="sun"></div>
+        <div class="field">
+          <div class="crop c1"></div>
+          <div class="crop c2"></div>
+          <div class="crop c3"></div>
+          <div class="crop c4"></div>
+          <div class="crop c5"></div>
+        </div>
+        <div class="farmer-figure">
+          <div class="farmer-body">
+            <div class="farmer-head"></div>
+            <div class="farmer-dupatta"></div>
+            <div class="farmer-torso"></div>
+            <div class="farmer-tool"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HER STORY SECTION -->
+  <section class="section story-section" id="story">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Her Journey</span>
+        <h2>30 Years of Unwavering Love</h2>
+        <p>Every grain she harvests, every meal she cooks — all for her family.</p>
+      </div>
+      <div class="story-cards">
+        <div class="story-card">
+          <div class="story-icon">🌅</div>
+          <h3>Before Dawn</h3>
+          <p>She wakes at 4 AM, lights the chulha, and begins cooking for 10 people — all before the rest of the world opens its eyes.</p>
+        </div>
+        <div class="story-card">
+          <div class="story-icon">🌾</div>
+          <h3>At the Farm</h3>
+          <p>After cooking, she goes straight to the farm. Rain or shine, summer or winter — she has never missed a day in 30 years.</p>
+        </div>
+        <div class="story-card">
+          <div class="story-icon">🌙</div>
+          <h3>After Dark</h3>
+          <p>She returns home tired, but still tends to the family — washing, cleaning, preparing for the next morning.</p>
+        </div>
+        <div class="story-card">
+          <div class="story-icon">💪</div>
+          <h3>Despite Pain</h3>
+          <p>Health problems have come, but she does not stop. Her children's dreams are her medicine. Their smiles are her strength.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DAILY ROUTINE TRACKER -->
+  <section class="section routine-section" id="routine">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Daily Schedule</span>
+        <h2>Her Daily Routine</h2>
+        <p>Track and honor every task she does from sunrise to sunset.</p>
+      </div>
+      <div class="routine-tracker">
+        <div class="routine-timeline">
+          <div class="timeline-item" data-time="04:00">
+            <div class="timeline-dot morning"></div>
+            <div class="timeline-content">
+              <span class="time-badge">4:00 AM</span>
+              <h4>Wake Up & Prayers</h4>
+              <p>Starts the day with gratitude and blessings for the family</p>
+              <div class="task-check" onclick="toggleTask(this)">
+                <span class="check-icon">✓</span> Mark Done
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item" data-time="04:30">
+            <div class="timeline-dot morning"></div>
+            <div class="timeline-content">
+              <span class="time-badge">4:30 AM</span>
+              <h4>Start Cooking for 10</h4>
+              <p>Prepares breakfast and tiffins for the whole family</p>
+              <div class="task-check" onclick="toggleTask(this)">
+                <span class="check-icon">✓</span> Mark Done
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item" data-time="06:30">
+            <div class="timeline-dot day"></div>
+            <div class="timeline-content">
+              <span class="time-badge">6:30 AM</span>
+              <h4>Leave for Farm</h4>
+              <p>Walk or travel to the farm with tools and supplies</p>
+              <div class="task-check" onclick="toggleTask(this)">
+                <span class="check-icon">✓</span> Mark Done
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item" data-time="07:00">
+            <div class="timeline-dot day"></div>
+            <div class="timeline-content">
+              <span class="time-badge">7:00 AM - 1:00 PM</span>
+              <h4>Farm Work</h4>
+              <p>Plowing, sowing, watering, weeding — with her own hands</p>
+              <div class="task-check" onclick="toggleTask(this)">
+                <span class="check-icon">✓</span> Mark Done
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item" data-time="13:00">
+            <div class="timeline-dot afternoon"></div>
+            <div class="timeline-content">
+              <span class="time-badge">1:00 PM</span>
+              <h4>Short Lunch Break</h4>
+              <p>A brief rest with a simple meal, often under a tree</p>
+              <div class="task-check" onclick="toggleTask(this)">
+                <span class="check-icon">✓</span> Mark Done
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item" data-time="14:00">
+            <div class="timeline-dot afternoon"></div>
+            <div class="timeline-content">
+              <span class="time-badge">2:00 PM - 5:00 PM</span>
+              <h4>Continue Farm Work</h4>
+              <p>Back to the fields. No complaints, just dedication.</p>
+              <div class="task-check" onclick="toggleTask(this)">
+                <span class="check-icon">✓</span> Mark Done
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item" data-time="17:00">
+            <div class="timeline-dot evening"></div>
+            <div class="timeline-content">
+              <span class="time-badge">5:00 PM</span>
+              <h4>Return Home</h4>
+              <p>Walk back home after a full day, still carrying the day's harvest</p>
+              <div class="task-check" onclick="toggleTask(this)">
+                <span class="check-icon">✓</span> Mark Done
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item" data-time="18:00">
+            <div class="timeline-dot evening"></div>
+            <div class="timeline-content">
+              <span class="time-badge">6:00 PM - 9:00 PM</span>
+              <h4>Cook Evening Meal</h4>
+              <p>Prepares dinner for all 10 family members again</p>
+              <div class="task-check" onclick="toggleTask(this)">
+                <span class="check-icon">✓</span> Mark Done
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item" data-time="21:00">
+            <div class="timeline-dot night"></div>
+            <div class="timeline-content">
+              <span class="time-badge">9:00 PM</span>
+              <h4>Check on Children's Studies</h4>
+              <p>Makes sure the children have studied and are ready for tomorrow</p>
+              <div class="task-check" onclick="toggleTask(this)">
+                <span class="check-icon">✓</span> Mark Done
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item" data-time="22:00">
+            <div class="timeline-dot night"></div>
+            <div class="timeline-content">
+              <span class="time-badge">10:00 PM</span>
+              <h4>Rest — Finally</h4>
+              <p>After 18 hours of work, she finally rests. Tomorrow begins again at 4 AM.</p>
+              <div class="task-check" onclick="toggleTask(this)">
+                <span class="check-icon">✓</span> Mark Done
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="routine-summary">
+          <div class="summary-card">
+            <h3>Today's Progress</h3>
+            <div class="progress-ring-container">
+              <svg class="progress-ring" width="120" height="120">
+                <circle class="progress-ring-bg" cx="60" cy="60" r="50"/>
+                <circle class="progress-ring-fill" id="progressRing" cx="60" cy="60" r="50"/>
+              </svg>
+              <div class="progress-text">
+                <span id="progressPercent">0%</span>
+                <small>Completed</small>
+              </div>
+            </div>
+            <p id="progressLabel">0 of 10 tasks done</p>
+            <button class="btn-secondary" onclick="resetTasks()">Reset Day</button>
+          </div>
+          <div class="summary-card motivation-card">
+            <h3>Today's Motivation</h3>
+            <blockquote id="motivationQuote">
+              "She did not choose an easy life. She chose to love her family more than her own comfort."
+            </blockquote>
+            <button class="btn-secondary" onclick="newQuote()">New Quote</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HEALTH CARE SECTION -->
+  <section class="section health-section" id="health">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Health & Wellness</span>
+        <h2>Take Care of Her Health</h2>
+        <p>She has cared for everyone. Now it's time to care for her too.</p>
+      </div>
+      <div class="health-grid">
+        <div class="health-card">
+          <div class="health-icon">💊</div>
+          <h3>Medicine Reminders</h3>
+          <div class="medicine-list" id="medicineList">
+            <div class="medicine-item">
+              <input type="checkbox" id="med1" class="med-check">
+              <label for="med1">Morning Medicine (After Breakfast)</label>
+            </div>
+            <div class="medicine-item">
+              <input type="checkbox" id="med2" class="med-check">
+              <label for="med2">Afternoon Medicine (After Lunch)</label>
+            </div>
+            <div class="medicine-item">
+              <input type="checkbox" id="med3" class="med-check">
+              <label for="med3">Evening Medicine (After Dinner)</label>
+            </div>
+          </div>
+          <div class="add-medicine">
+            <input type="text" id="newMed" placeholder="Add medicine name..." class="input-field"/>
+            <button class="btn-add" onclick="addMedicine()">+ Add</button>
+          </div>
+        </div>
+
+        <div class="health-card">
+          <div class="health-icon">💧</div>
+          <h3>Water Intake</h3>
+          <p class="health-desc">Working on the farm means she needs to stay hydrated. Track daily water intake.</p>
+          <div class="water-tracker">
+            <div class="water-glasses" id="waterGlasses">
+              <!-- Generated by JS -->
+            </div>
+            <p id="waterCount">0 / 8 glasses today</p>
+          </div>
+        </div>
+
+        <div class="health-card">
+          <div class="health-icon">🧘</div>
+          <h3>Rest & Recovery</h3>
+          <p class="health-desc">Her body needs rest. Gentle reminders to take breaks during farm work.</p>
+          <div class="rest-tips">
+            <div class="tip-item">
+              <span class="tip-icon">🌿</span>
+              <span>Sit in shade every 2 hours</span>
+            </div>
+            <div class="tip-item">
+              <span class="tip-icon">🍃</span>
+              <span>Stretch back and shoulders in morning</span>
+            </div>
+            <div class="tip-item">
+              <span class="tip-icon">🌸</span>
+              <span>Apply warm compress on joints at night</span>
+            </div>
+            <div class="tip-item">
+              <span class="tip-icon">🥛</span>
+              <span>Drink warm turmeric milk before sleep</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="health-card">
+          <div class="health-icon">📋</div>
+          <h3>Doctor Visits</h3>
+          <p class="health-desc">Keep track of upcoming checkups and health notes.</p>
+          <div class="doctor-list" id="doctorList">
+            <div class="doctor-item">
+              <span class="doc-date">Next Checkup:</span>
+              <input type="date" class="date-input" id="nextCheckup"/>
+            </div>
+            <div class="health-notes">
+              <textarea placeholder="Write health notes here..." class="notes-field" rows="3"></textarea>
+            </div>
+          </div>
+          <button class="btn-secondary" onclick="saveNotes()">Save Notes</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHILDREN'S EDUCATION SECTION -->
+  <section class="section children-section" id="children">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Her Dream</span>
+        <h2>Children's Education Tracker</h2>
+        <p>Her hard work is their foundation. Every drop of sweat is their future.</p>
+      </div>
+      <div class="children-grid">
+        <div class="children-header-card">
+          <h3>Why She Works</h3>
+          <p>"I did not go to school much. But I want my children to study well, get good jobs, and live a life without struggle. That is why I work. Every day."</p>
+          <span class="quote-attr">— Her words, her dream</span>
+        </div>
+        <div class="children-tracker">
+          <h3>Add a Child's Study Progress</h3>
+          <div class="add-child-form">
+            <input type="text" id="childName" placeholder="Child's Name" class="input-field"/>
+            <input type="text" id="childClass" placeholder="Class / Grade" class="input-field"/>
+            <input type="text" id="childSubject" placeholder="Subject Studying Today" class="input-field"/>
+            <input type="number" id="childHours" placeholder="Hours studied today" class="input-field" min="0" max="24"/>
+            <button class="btn-primary" onclick="addChild()">Add Child</button>
+          </div>
+          <div class="children-list" id="childrenList">
+            <!-- Children added dynamically -->
+          </div>
+        </div>
+      </div>
+
+      <div class="motivation-banner">
+        <div class="banner-icon">🌟</div>
+        <div class="banner-text">
+          <h3>She Works So You Can Study</h3>
+          <p>Remember — while you are sitting in a classroom, she is standing in a field. Her sacrifice is your opportunity. Make her proud.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRIBUTE SECTION -->
+  <section class="section tribute-section" id="tribute">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">With Love</span>
+        <h2>A Tribute to Her Strength</h2>
+        <p>Leave a message of love and gratitude for her.</p>
+      </div>
+
+      <div class="tribute-board">
+        <div class="write-tribute">
+          <h3>Write a Message for Her</h3>
+          <input type="text" id="tributeAuthor" placeholder="Your name (e.g., Your child's name)" class="input-field"/>
+          <textarea id="tributeMessage" placeholder="Write your message of love and thanks..." class="notes-field" rows="4"></textarea>
+          <button class="btn-primary" onclick="addTribute()">Post Message</button>
+        </div>
+
+        <div class="tribute-messages" id="tributeMessages">
+          <div class="tribute-card pre-written">
+            <div class="tribute-heart">❤️</div>
+            <p>"Aai, you are the reason we have a roof, food, and an education. We see your pain but also your love. We will make you proud."</p>
+            <span class="tribute-by">— Your Children</span>
+          </div>
+          <div class="tribute-card pre-written">
+            <div class="tribute-heart">🌸</div>
+            <p>"30 years of selfless work. No holiday. No rest. Just pure love for her family. She is not just a farmer — she is a hero."</p>
+            <span class="tribute-by">— This Project</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="leaf">🌿</span> Shakti
+        <p>Made with love for every hardworking farmer mother.</p>
+      </div>
+      <div class="footer-message">
+        <p>"The world runs on the hands of women like her. Remember her. Honor her. Love her."</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Made with ❤️ in honor of all farmer mothers who give everything for their families.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
